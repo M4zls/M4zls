@@ -3,7 +3,7 @@
 </div>
 
 
-## What Up, I'm Maxi 👋
+## Hi, I'm Max 👋
 
 🚀 Estudiante de **Ingeniería en Informática**
 
